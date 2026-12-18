@@ -1,19 +1,35 @@
 # Hi There, I'm Habib Ritonga 👋
 
-#### I'm a web dev eager to showcase my projects to find exciting opportunities or connect with like-minded individuals for collaboration. If you interested to working together or explore with me, feel free to reach out to me through my social links above. Check out my projects below, and don't hesitate to leave a star (or 'like') if you find something inspiring or useful. Looking forward to building something amazing with you! ❤️
+#### I'm a Full-Stack Web Developer currently open to work (onsite, remote, or freelance) and open to collaboration. I'm eager to showcase my projects to find exciting opportunities and connect with like-minded individuals. If you're interested in working together or exploring ideas with me, feel free to reach out through my social links above. Check out my projects below, and don't hesitate to leave a star ⭐ if you find something inspiring or useful. Looking forward to building something amazing with you! ❤️
 
 - 💞️ I’m looking to a partner in code 👀.
 - 📫 My Portfolio?? : https://habibfunc.vercel.app
 
 ## Tech stack i used :
 
-[![My Skills](https://skillicons.dev/icons?i=typescript,nodejs,postgresql,mysql,react,tailwindcss&perline=3)](https://skillicons.dev)
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" height="28" />
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" height="28" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" height="28" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" height="28" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" height="28" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="28" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="28" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" height="28" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" height="28" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" height="28" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="28" />
+</p>
 
 
 ## Check out some of the things I've built!
 
 <ul>
-  <li><a href="https://habibfunc.vercel.app">HabibFnc Portfolio (Always Update)</a></li>
+  <li><a href="https://stockflowku.vercel.app">StockFlow (Under Construction)</a></li>
   <li><a href="https://aerosenses.vercel.app">AeroSense (Discontinued)</a></li>
 </ul>
 
