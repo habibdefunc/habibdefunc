@@ -10,7 +10,7 @@
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" height="28" />
   <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" height="28" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" height="28" />
+  <img src="https://img.shields.io/badge/CI4-FF2D20?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CI4" height="28" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" height="28" />
 </p>
 <p>
@@ -29,7 +29,6 @@
 ## Check out some of the things I've built!
 
 <ul>
-  <li><a href="https://stockflowku.vercel.app">StockFlow (Under Construction)</a></li>
   <li><a href="https://aerosenses.vercel.app">AeroSense (Discontinued)</a></li>
 </ul>
 
