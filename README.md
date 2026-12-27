@@ -9,7 +9,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" height="28" />
-  <img src="https://img.shields.io/badge/Fiber-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Fiber" height="28" />
+  <img src="https://img.shields.io/badge/Fiber-008ECF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTcuNSA1aDE0LjVsLTEgM0g2LjV6bS00LjUgNS41aDE4bC0xIDNIMnptOS41IDUuNWg3LjVsLTEgM2gtNy41eiIvPjwvc3ZnPg==" alt="Fiber" height="28" />
   <img src="https://img.shields.io/badge/CI4-FF2D20?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CI4" height="28" />
 </p>
 <p>
