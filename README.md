@@ -32,14 +32,6 @@
   <li><a href="https://aerosenses.vercel.app">AeroSense (Discontinued)</a></li>
 </ul>
 
-## Play with me :
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/habibdefunc/habibdefunc/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/habibdefunc/habibdefunc/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/habibdefunc/habibdefunc/output/pacman-contribution-graph.svg">
-</picture>
-
 ## Connect with me :
 
 <a href = "https://www.instagram.com/mhdnaufalhartg/" alt="Instagram"><img src="https://img.icons8.com/fluency//000000/instagram-new.png" height="40" width="40" style= margin-right:15px;/></a>
