@@ -3,7 +3,7 @@
 #### I'm a Full-Stack Web Developer currently open to work (onsite, remote, or freelance) and open to collaboration. I'm eager to showcase my projects to find exciting opportunities and connect with like-minded individuals. If you're interested in working together or exploring ideas with me, feel free to reach out through my social links above. Check out my projects below, and don't hesitate to leave a star ⭐ if you find something inspiring or useful. Looking forward to building something amazing with you! ❤️
 
 - 💞️ I’m looking to a partner in code 👀.
-- 📫 My Portfolio?? : https://habibfunc.vercel.app
+- 📫 My Portfolio?? : https://habibfnc.vercel.app
 
 ## Tech stack i used :
 
